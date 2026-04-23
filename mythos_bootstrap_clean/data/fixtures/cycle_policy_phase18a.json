@@ -1,0 +1,38 @@
+{
+  "version": "phase18a-1",
+  "decision_file_patch_flow": [
+    "export",
+    "validate",
+    "suggest_patch",
+    "revalidate",
+    "apply"
+  ],
+  "query_profile_hierarchy": [
+    "global",
+    "domain",
+    "project",
+    "team",
+    "environment"
+  ],
+  "query_quotas": {
+    "max_per_domain": 3,
+    "max_per_project": 5,
+    "max_per_team": 2,
+    "max_recent": 2,
+    "max_historical": 2
+  },
+  "cleanup_batch_lifecycle": {
+    "expire_after_hours": 24,
+    "statuses": [
+      "pending",
+      "expired",
+      "cleaned",
+      "applied"
+    ]
+  },
+  "competition_policy": {
+    "closed": "governance confidence hint",
+    "archived": "operational caution",
+    "ungoverned_low_trust": "do not let score alone decide"
+  }
+}

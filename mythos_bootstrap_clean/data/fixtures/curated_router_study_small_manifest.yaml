@@ -1,0 +1,28 @@
+manifest_schema_version: 1.0
+fixture_schema_version: 1.0.0
+compatibility_version: yaml-router-small
+migration_notes: YAML manifest example for curated_router_study_small.
+version: router-small-manifest-yaml-v1
+project: curated-router-small
+cycle_id: cycle_router_small_manifest_yaml_v1
+domain: systems
+package_path: curated_router_study_small
+queries:
+  - Should ambiguous requests always use deep reasoning?
+  - Does the router always use fast path?
+sources:
+  - path: README.md
+    source_kind: repo
+    source_subkind: readme
+    trust: medium
+    readme_role: introductory
+  - path: docs/routing.md
+    source_kind: doc
+    source_subkind: docs
+    trust: high
+    metadata:
+      source_family: operational
+  - path: tests/test_router.py
+    source_kind: file
+    source_subkind: test
+    trust: high

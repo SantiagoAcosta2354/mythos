@@ -1,0 +1,29 @@
+{
+  "memory_id": "mem_1776892666888_0_87856ffb",
+  "content": "It says deep reasoning is never needed for simple lookup examples.",
+  "memory_type": "study_claim",
+  "semantic_tags": [
+    "deep",
+    "examples",
+    "lookup",
+    "needed",
+    "never",
+    "reasoning",
+    "says",
+    "simple",
+    "study:approved",
+    "study:claim:study_curated_readme_router_documentation_claim_2_af0398c1",
+    "study:cycle:study_cycle_1776892666885",
+    "study:domain:systems",
+    "study:project:curated-router",
+    "study:source:study_curated_readme_router",
+    "study:source_kind:repo",
+    "study:source_subkind:readme"
+  ],
+  "gravity_score": 0.58,
+  "confidence": 0.84,
+  "created_at": 1776892666.8887122,
+  "last_access_at": 1776892666.8887122,
+  "source_ref": "study:study_curated_readme_router:repo:readme:README.md#claim=study_curated_readme_router_documentation_claim_2_af0398c1",
+  "access_count": 0
+}

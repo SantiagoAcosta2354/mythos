@@ -1,0 +1,11 @@
+{
+  "project": "local-router",
+  "version": "2026.04.0",
+  "release_tag": "v2026.04.0",
+  "team": "core-study",
+  "environment": "local",
+  "markers": [
+    "release-2026-04",
+    "router-release-2026-04"
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "event_type": "study_override_cleanup_batch",
+    "phase": "phase18a",
+    "batch_id": "cleanup_batch_phase18a_expired",
+    "confirm_token": "phase18a-demo",
+    "timestamp_offset_hours": -48,
+    "status": "confirmed",
+    "reason": "fixture pending cleanup batch",
+    "requester": "fixture",
+    "targets": [
+      {
+        "override_id": "override_phase18a_1",
+        "cycle_id": "cycle_phase18a_fixture",
+        "project_name": "local-router",
+        "expires_at_offset_hours": -48
+      }
+    ],
+    "planned": 1
+  }
+]

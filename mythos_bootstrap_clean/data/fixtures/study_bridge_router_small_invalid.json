@@ -1,0 +1,17 @@
+{
+  "fixture_schema_version": "9.9.9",
+  "version": "router-small-invalid-v1",
+  "project": "curated-router-small",
+  "cycle_id": "cycle_router_small_invalid",
+  "domain": "systems",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?"
+  ],
+  "memories": [
+    {
+      "content": "This invalid memory is missing source_ref and source_subkind.",
+      "source_kind": "repo",
+      "trust": "medium"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "version": "phase19a-1",
+  "override_policy": {
+    "scope": "cycle",
+    "require_reason": true,
+    "default_ttl_hours": 24,
+    "audited": true,
+    "cleanup_expired": true,
+    "programmable_cleanup": true,
+    "cleanup_min_age_hours": 1,
+    "visible_lifecycle_states": [
+      "active",
+      "expired",
+      "cleaned"
+    ]
+  },
+  "default": {
+    "project_name": "default",
+    "domain": "general",
+    "risk_level": "medium",
+    "preferred_policy_profile": "general_balanced",
+    "max_sources_per_cycle": 8,
+    "max_claims_per_cycle": 12,
+    "max_ingestions_per_cycle": 4,
+    "max_tombstones_per_cycle": 4,
+    "allowed_license_status": [
+      "known"
+    ],
+    "allowed_domains": []
+    ,
+    "competition_weights": {
+      "cycle_state": {
+        "closed": 0.018,
+        "archived": -0.012
+      },
+      "trust_hint": {
+        "high": 0.008,
+        "low": -0.008,
+        "ungoverned_low": -0.006
+      },
+      "source_kind": {
+        "test": 0.004,
+        "doc": 0.003
+      }
+    }
+  },
+  "projects": {
+    "local-router": {
+      "project_name": "local-router",
+      "domain": "systems",
+      "risk_level": "medium",
+      "preferred_policy_profile": "framework_docs_first",
+      "max_sources_per_cycle": 4,
+      "max_claims_per_cycle": 2,
+      "max_ingestions_per_cycle": 1,
+      "max_tombstones_per_cycle": 2,
+      "allowed_license_status": [
+        "known"
+      ],
+      "allowed_domains": [
+        "systems"
+      ],
+      "competition_weights": {
+        "cycle_state": {
+          "closed": 0.024,
+          "archived": -0.016
+        },
+        "trust_hint": {
+          "high": 0.014,
+          "low": -0.012,
+          "ungoverned_low": -0.01
+        },
+        "source_kind": {
+          "test": 0.009,
+          "doc": 0.006,
+          "example": -0.004
+        },
+        "governance_maturity": {
+          "closed": 0.01,
+          "archived": -0.008
+        }
+      }
+    },
+    "local-router-extra": {
+      "project_name": "local-router-extra",
+      "domain": "systems",
+      "risk_level": "low",
+      "preferred_policy_profile": "general_balanced",
+      "max_sources_per_cycle": 4,
+      "max_claims_per_cycle": 2,
+      "max_ingestions_per_cycle": 1,
+      "max_tombstones_per_cycle": 2,
+      "allowed_license_status": [
+        "known"
+      ],
+      "allowed_domains": [
+        "systems"
+      ]
+    },
+    "unknown-license-project": {
+      "project_name": "unknown-license-project",
+      "domain": "systems",
+      "risk_level": "high",
+      "preferred_policy_profile": "general_balanced",
+      "max_sources_per_cycle": 2,
+      "max_claims_per_cycle": 2,
+      "max_ingestions_per_cycle": 0,
+      "max_tombstones_per_cycle": 1,
+      "allowed_license_status": [
+        "known"
+      ],
+      "allowed_domains": [
+        "systems"
+      ]
+    }
+  }
+}

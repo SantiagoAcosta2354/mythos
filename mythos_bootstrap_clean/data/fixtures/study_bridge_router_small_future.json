@@ -1,0 +1,21 @@
+{
+  "fixture_schema_version": "1.1.0",
+  "compatibility_version": "future-study-fixture",
+  "migration_notes": "Prepared future schema fixture; should be rejected explicitly until migrated.",
+  "version": "router-small-future-v1",
+  "project": "curated-router-small",
+  "cycle_id": "cycle_router_small_future_v1",
+  "domain": "systems",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?"
+  ],
+  "memories": [
+    {
+      "content": "Future-version fixture placeholder.",
+      "source_ref": "study:router_small_future:doc:docs:docs/routing.md#section=future",
+      "source_kind": "doc",
+      "source_subkind": "docs",
+      "trust": "high"
+    }
+  ]
+}

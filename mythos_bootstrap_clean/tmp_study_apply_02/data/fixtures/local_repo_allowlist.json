@@ -1,0 +1,24 @@
+{
+  "allowed_repos": [
+    {
+      "path": "data/fixtures/local_repo_sample",
+      "project_name": "local-router",
+      "domain": "systems",
+      "license": "MIT",
+      "policy_profile": "framework_docs_first",
+      "max_files": 6,
+      "max_depth": 4,
+      "max_file_kb": 64
+    },
+    {
+      "path": "data/fixtures/local_repo_sample_extra",
+      "project_name": "local-router-extra",
+      "domain": "systems",
+      "license": "MIT",
+      "policy_profile": "general_balanced",
+      "max_files": 4,
+      "max_depth": 3,
+      "max_file_kb": 48
+    }
+  ]
+}

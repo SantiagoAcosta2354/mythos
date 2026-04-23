@@ -1,0 +1,6 @@
+{
+  "repos": [
+    { "path": "data/fixtures/local_repo_sample" },
+    { "path": "data/fixtures/local_repo_sample_extra" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "memory_id": "mem_1776892000966_0_ada5902c",
+  "content": "The curated router is the ultimate fast path for every request.",
+  "memory_type": "study_claim",
+  "semantic_tags": [
+    "curated",
+    "every",
+    "fast",
+    "path",
+    "request",
+    "router",
+    "study:approved",
+    "study:claim:study_curated_readme_router_documentation_claim_1_81145c6c",
+    "study:cycle:study_cycle_1776892000948",
+    "study:domain:systems",
+    "study:project:curated-router",
+    "study:source:study_curated_readme_router",
+    "study:source_kind:repo",
+    "study:source_subkind:readme",
+    "ultimate"
+  ],
+  "gravity_score": 0.58,
+  "confidence": 0.84,
+  "created_at": 1776892000.966634,
+  "last_access_at": 1776892000.966634,
+  "source_ref": "study:study_curated_readme_router:repo:readme:README.md#claim=study_curated_readme_router_documentation_claim_1_81145c6c",
+  "access_count": 0
+}

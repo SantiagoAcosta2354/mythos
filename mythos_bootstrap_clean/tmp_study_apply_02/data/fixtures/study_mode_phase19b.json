@@ -1,0 +1,32 @@
+{
+  "version": "phase19b-1",
+  "guided_checkpoints": [
+    "intake",
+    "review_queue",
+    "decision_patch",
+    "query_audit",
+    "cleanup_preview",
+    "report_export",
+    "period_dashboard"
+  ],
+  "period_dashboard": {
+    "persist_history": true,
+    "formats": [
+      "json",
+      "markdown"
+    ]
+  },
+  "compaction_history": {
+    "enabled": true,
+    "retained_ledgers": [
+      "patch_previews",
+      "dashboards",
+      "period_dashboards"
+    ]
+  },
+  "release_sampling": {
+    "project": "local-router",
+    "canonical_window": "release_2026_04",
+    "manifest": "release_manifest_local_router.json"
+  }
+}

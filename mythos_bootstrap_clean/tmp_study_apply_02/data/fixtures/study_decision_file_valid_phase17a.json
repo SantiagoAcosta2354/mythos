@@ -1,0 +1,40 @@
+{
+  "version": "phase17a-1",
+  "cycle_id": "cycle_phase17a_fixture",
+  "queue_tokens": [
+    "queue_phase17a_fixture"
+  ],
+  "reason": "phase17a fixture decision file",
+  "reviewer": "phase17a-reviewer",
+  "approve": [
+    "claim_phase17a_001"
+  ],
+  "reject": [
+    "claim_phase17a_002"
+  ],
+  "reopen": [],
+  "comments": {
+    "claim_phase17a_001": "Approved from reviewed fixture.",
+    "claim_phase17a_002": "Rejected because the fixture marks it as noisy."
+  },
+  "reviewers": {
+    "claim_phase17a_001": "phase17a-reviewer",
+    "claim_phase17a_002": "phase17a-reviewer"
+  },
+  "priorities": {
+    "claim_phase17a_001": "high",
+    "claim_phase17a_002": "normal"
+  },
+  "items": [
+    {
+      "review_id": "claim_phase17a_001",
+      "item_type": "claim",
+      "priority": "high"
+    },
+    {
+      "review_id": "claim_phase17a_002",
+      "item_type": "claim",
+      "priority": "normal"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "manifest_schema_version": "9.9.9",
+  "version": "router-small-manifest-invalid-v1",
+  "project": "curated-router-small",
+  "cycle_id": "cycle_router_small_manifest_invalid",
+  "domain": "systems",
+  "package_path": "curated_router_study_small",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?"
+  ],
+  "sources": [
+    {
+      "path": "missing/router.md",
+      "source_kind": "doc",
+      "trust": "high"
+    }
+  ]
+}

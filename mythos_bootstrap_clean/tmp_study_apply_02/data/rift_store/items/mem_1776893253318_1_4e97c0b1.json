@@ -1,0 +1,28 @@
+{
+  "memory_id": "mem_1776893253318_1_4e97c0b1",
+  "content": "Function route returns fast_path.",
+  "memory_type": "study_claim",
+  "semantic_tags": [
+    "fast_path",
+    "function",
+    "returns",
+    "route",
+    "study:approved",
+    "study:claim:study_curated_code_router_code_claim_3_4b69d740",
+    "study:conflict:study_conflict_6db729e2f6f9",
+    "study:cycle:study_cycle_1776893253311",
+    "study:domain:systems",
+    "study:global_conflict:global_study_conflict_6db729e2f6f9",
+    "study:project:curated-router",
+    "study:source:study_curated_code_router",
+    "study:source_conflict",
+    "study:source_kind:file",
+    "study:source_subkind:code"
+  ],
+  "gravity_score": 0.58,
+  "confidence": 0.84,
+  "created_at": 1776893253.318576,
+  "last_access_at": 1776893253.318576,
+  "source_ref": "study:study_curated_code_router:file:code:src/router.py#claim=study_curated_code_router_code_claim_3_4b69d740",
+  "access_count": 0
+}

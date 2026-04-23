@@ -1,0 +1,31 @@
+{
+  "memory_id": "mem_1776893253314_0_597cb323",
+  "content": "Function route returns deep_reasoning when request.is_ambiguous.",
+  "memory_type": "study_claim",
+  "semantic_tags": [
+    "deep_reasoning",
+    "function",
+    "is_ambiguous",
+    "request",
+    "returns",
+    "route",
+    "study:approved",
+    "study:claim:study_curated_code_router_code_claim_2_a39e7a12",
+    "study:conflict:study_conflict_776546e06bec",
+    "study:cycle:study_cycle_1776893253311",
+    "study:domain:systems",
+    "study:global_conflict:global_study_conflict_776546e06bec",
+    "study:project:curated-router",
+    "study:source:study_curated_code_router",
+    "study:source_conflict",
+    "study:source_kind:file",
+    "study:source_subkind:code",
+    "when"
+  ],
+  "gravity_score": 0.58,
+  "confidence": 0.84,
+  "created_at": 1776893253.3144794,
+  "last_access_at": 1776893253.3144794,
+  "source_ref": "study:study_curated_code_router:file:code:src/router.py#claim=study_curated_code_router_code_claim_2_a39e7a12",
+  "access_count": 0
+}

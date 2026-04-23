@@ -1,0 +1,26 @@
+{
+  "version": "phase17b-1",
+  "decision_validation": {
+    "incremental": true,
+    "block_size": 3,
+    "hints": true
+  },
+  "query_profiles": {
+    "inheritance_order": [
+      "global",
+      "domain",
+      "project",
+      "purpose"
+    ],
+    "default_profile": "router_governance_full"
+  },
+  "cleanup_batches": {
+    "preview": true,
+    "confirm": true,
+    "post_apply_report": true
+  },
+  "history": {
+    "aggregate_windows": true,
+    "default_days": 30
+  }
+}

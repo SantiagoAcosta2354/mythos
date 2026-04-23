@@ -1,0 +1,8 @@
+What is a Python list?
+Rewrite this sentence better.
+Should I refactor this now?
+Which approach is better for caching?
+My app fails sometimes in production after login.
+Does the router always use fast path?
+Should ambiguous requests always use deep reasoning?
+Summarize the disagreement between docs, code and tests for ambiguous requests.

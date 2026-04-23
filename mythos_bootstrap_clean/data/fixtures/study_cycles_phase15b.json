@@ -1,0 +1,47 @@
+{
+  "version": "phase15b-1",
+  "cycles": [
+    {
+      "cycle_id": "cycle_fixture_open",
+      "state": "open",
+      "project_name": "local-router",
+      "counters": {
+        "intake": 1,
+        "review_decisions": 0,
+        "ingestions": 0,
+        "tombstones": 0,
+        "restores": 0,
+        "snapshots": 1,
+        "reports": 0
+      }
+    },
+    {
+      "cycle_id": "cycle_fixture_closed",
+      "state": "closed",
+      "project_name": "local-router",
+      "counters": {
+        "intake": 1,
+        "review_decisions": 2,
+        "ingestions": 1,
+        "tombstones": 1,
+        "restores": 1,
+        "snapshots": 1,
+        "reports": 1
+      },
+      "budget_override": {
+        "project_name": "local-router",
+        "overrides": {
+          "max_claims_per_cycle": 3
+        },
+        "requester": "phase15b-fixture",
+        "reason": "temporary cycle review allowance"
+      },
+      "retrieval_before_after": {
+        "query": "ambiguous requests deep reasoning",
+        "action": "tombstone",
+        "active_count_delta": -1,
+        "risk_level": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "memory_id": "mem_1776893253325_3_acd0d8b5",
+  "content": "Test test_ambiguous_request_uses_deep_reasoning covers ambiguous request uses deep reasoning.",
+  "memory_type": "study_claim",
+  "semantic_tags": [
+    "ambiguous",
+    "covers",
+    "deep",
+    "reasoning",
+    "request",
+    "study:approved",
+    "study:claim:study_curated_test_router_test_claim_1_b7072740",
+    "study:conflict:study_conflict_39b181a06b24",
+    "study:cycle:study_cycle_1776893253311",
+    "study:domain:systems",
+    "study:global_conflict:global_study_conflict_39b181a06b24",
+    "study:project:curated-router",
+    "study:source:study_curated_test_router",
+    "study:source_conflict",
+    "study:source_kind:file",
+    "study:source_subkind:test",
+    "test",
+    "test_ambiguous_request_uses_deep_reasoning",
+    "uses"
+  ],
+  "gravity_score": 0.58,
+  "confidence": 0.84,
+  "created_at": 1776893253.325923,
+  "last_access_at": 1776893253.325923,
+  "source_ref": "study:study_curated_test_router:file:test:tests/test_router.py#claim=study_curated_test_router_test_claim_1_b7072740",
+  "access_count": 0
+}

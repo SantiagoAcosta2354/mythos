@@ -1,0 +1,354 @@
+{
+  "version": "phase19b-1",
+  "source_weights": {
+    "doc": 0.82,
+    "repo": 0.72,
+    "file": 0.62,
+    "snippet": 0.45,
+    "example": 0.42
+  },
+  "subkind_weights": {
+    "docs": 0.86,
+    "readme": 0.62,
+    "code": 0.68,
+    "test": 0.78,
+    "example": 0.44,
+    "issue": 0.35
+  },
+  "review_required": {
+    "max_auto_accept_weight": 0.64,
+    "marketing_readme": true,
+    "unknown_license": true,
+    "conflict": true
+  },
+  "intake_limits": {
+    "max_sources": 24,
+    "max_claims_per_source": 5
+  },
+  "local_repo": {
+    "require_allowlist": true,
+    "max_files": 32,
+    "max_file_kb": 64,
+    "max_depth": 5,
+    "allowed_extensions": [
+      ".md",
+      ".py",
+      ".js",
+      ".ts",
+      ".json",
+      ".yaml",
+      ".yml"
+    ],
+    "excluded_dirs": [
+      ".git",
+      "__pycache__",
+      ".pytest_cache",
+      ".mypy_cache",
+      "node_modules",
+      "dist",
+      "build"
+    ],
+    "excluded_file_globs": [
+      "*.pyc",
+      "*.pyo",
+      "*.png",
+      "*.jpg",
+      "*.jpeg",
+      "*.gif",
+      "*.zip",
+      "*.exe",
+      "*.dll"
+    ]
+  },
+  "license_governance": {
+    "known_licenses": [
+      "MIT",
+      "Apache-2.0",
+      "BSD-3-Clause",
+      "BSD-2-Clause",
+      "GPL-3.0"
+    ],
+    "review_unknown": true,
+    "warn_missing": true
+  },
+  "conflict_rules": {
+    "min_shared_focus_tokens": 2,
+    "doc_code_conflict_review": true,
+    "example_test_conflict_review": true
+  },
+  "default_profile": "general_balanced",
+  "domain_profiles": {
+    "cryptography": "crypto_strict",
+    "systems": "framework_docs_first",
+    "learning": "general_balanced"
+  },
+  "project_profiles": {
+    "curated-router": "framework_docs_first"
+  },
+  "profiles": {
+    "general_balanced": {},
+    "crypto_strict": {
+      "review_required": {
+        "max_auto_accept_weight": 0.72
+      },
+      "source_weights": {
+        "doc": 0.86,
+        "file": 0.66,
+        "example": 0.34
+      },
+      "subkind_weights": {
+        "docs": 0.9,
+        "test": 0.82,
+        "example": 0.32
+      }
+    },
+    "framework_docs_first": {
+      "review_required": {
+        "max_auto_accept_weight": 0.66
+      },
+      "source_weights": {
+        "doc": 0.88,
+        "repo": 0.66,
+        "file": 0.64,
+        "example": 0.38
+      },
+      "subkind_weights": {
+        "docs": 0.92,
+        "readme": 0.58,
+        "code": 0.7,
+        "test": 0.82,
+        "example": 0.38
+      }
+    }
+  },
+  "ingestion": {
+    "gravity_score": 0.58,
+    "confidence": 0.84,
+    "require_approval": true
+  },
+  "tombstone": {
+    "confidence_floor": 0.05,
+    "gravity_floor": 0.0
+  },
+  "project_budget_governance": {
+    "budget_file": "project_budgets.json",
+    "require_cycle_id": true,
+    "dry_run_risk_preview": true,
+    "retrieval_impact_audit": true
+  },
+  "cycle_governance": {
+    "states": [
+      "open",
+      "reviewed",
+      "closed",
+      "archived"
+    ],
+    "require_reason_for_close": true,
+    "allow_reopen": true,
+    "record_retrieval_queries": true,
+    "before_after_audit": true,
+    "budget_overrides": {
+      "scope": "cycle",
+      "require_reason": true,
+      "require_requester": true
+    },
+    "guardrails": {
+      "block_close_pending_reviews": true,
+      "block_close_high_risk": true,
+      "active_conflict_threshold": 1,
+      "allow_bypass": true,
+      "require_bypass_if_pending_reviews": true,
+      "require_bypass_if_active_conflicts": true,
+      "require_bypass_if_high_risk": true,
+      "require_reason_min_length": 1
+    },
+    "query_sets": {
+      "fixture": "study_query_sets.json",
+      "run_without_writing_by_default": true
+    },
+    "decision_file_exports": {
+      "format_version": "phase17b-1",
+      "default_decision": "pending"
+    },
+    "decision_files": {
+      "format_version": "phase18b-1",
+      "require_reviewer": true,
+      "require_comment_for_reject": true,
+      "require_comment_for_apply": false,
+      "incremental_validation": true,
+      "block_validation": true,
+      "correction_hints": true,
+      "suggested_json_patches": true,
+      "patch_preview_exports": {
+        "enabled": true,
+        "write_separate_file": true,
+        "never_modify_original": true
+      },
+      "batch_patch_apply": {
+        "enabled": true,
+        "dry_run_default": true,
+        "report_remaining_errors": true
+      },
+      "patch_preview_promotion": {
+        "enabled": true,
+        "dry_run_default": true,
+        "validate_before_promote": true,
+        "never_modify_original": true,
+        "audit_promotions": true
+      },
+      "patch_roundtrip": [
+        "export",
+        "validate",
+        "suggest_patch",
+        "export_patch_preview",
+        "promote_preview",
+        "revalidate",
+        "apply"
+      ],
+      "allowed_states": [
+        "approved",
+        "rejected",
+        "pending"
+      ]
+    },
+    "cleanup_batches": {
+      "require_confirm_batch": true,
+      "post_apply_report": true,
+      "append_only": true,
+      "expire_after_hours": 24,
+      "inspect_lifecycle": true,
+      "ledger_retention": {
+        "default_retain": 100,
+        "default_retain_days": 30,
+        "preview_before_apply": true,
+        "by_ledger": {
+          "patch_previews": {
+            "retain": 3,
+            "retain_days": 30
+          },
+          "dashboards": {
+            "retain": 4,
+            "retain_days": 45
+          },
+          "period_dashboards": {
+            "retain": 6,
+            "retain_days": 60
+          },
+          "guided_runs": {
+            "retain": 8,
+            "retain_days": 30
+          }
+        }
+      },
+      "ledger_compaction": {
+        "snapshot_before_compaction": true,
+        "ledgers": [
+          "patch_previews",
+          "cleanup_batch_lifecycle",
+          "dashboards"
+        ],
+        "explicit_apply_only": true
+      }
+    },
+    "history_inspection": {
+      "aggregate_windows": true,
+      "default_window_days": 30,
+      "governance_dashboard": true,
+      "period_dashboards": [
+        "day",
+        "week",
+        "canonical",
+        "project"
+      ],
+      "guided_run_history": true
+    },
+    "query_profiles": {
+      "hierarchy_levels": [
+        "global",
+        "domain",
+        "project",
+        "team",
+        "environment"
+      ],
+      "quotas": [
+        "max_per_domain",
+        "max_per_project",
+        "max_per_team",
+        "max_per_environment",
+        "max_per_window",
+        "max_recent",
+        "max_historical"
+      ],
+      "canonical_windows": [
+        "last_7d",
+        "last_30d",
+        "release_window",
+        "audit_window"
+      ],
+      "release_sampling": true
+    },
+    "competition_policy": {
+      "use_provenance_hints": true,
+      "use_trust_hints": true,
+      "use_governance_maturity": true,
+      "project_budget_override": true,
+      "precedence": [
+        "study_policy",
+        "query_profile",
+        "project_budget"
+      ],
+      "closed_trust_bonus": 0.008,
+      "archived_low_trust_penalty": 0.008,
+      "weights": {
+        "source_kind": {
+          "doc": 0.004,
+          "file": 0.002,
+          "test": 0.006,
+          "example": -0.002
+        },
+        "trust_hint": {
+          "high": 0.01,
+          "medium": 0.002,
+          "low": -0.01,
+          "ungoverned_low": -0.008
+        },
+        "governance_maturity": {
+          "closed": 0.006,
+          "reviewed": 0.003,
+          "archived": -0.006
+        },
+        "cycle_state": {
+          "closed": 0.018,
+          "reviewed": 0.006,
+          "open": 0.0,
+          "archived": -0.014
+        }
+      },
+      "audit": {
+        "enabled": true,
+        "winner_reason": true,
+        "loser_reason": true
+      }
+    },
+    "guided_study_mode": {
+      "checkpoints": [
+        "intake",
+        "review_queue",
+        "decision_patch",
+        "query_audit",
+        "cleanup_preview",
+        "report_export",
+        "period_dashboard"
+      ],
+      "allow_step_apply_preview": true,
+      "reviewable_batches": [
+        "query_audit",
+        "cleanup_preview"
+      ]
+    },
+    "release_sampling": {
+      "prefer_manifest_metadata": true,
+      "allow_release_markers": true
+    }
+  }
+}

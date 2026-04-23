@@ -1,0 +1,40 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local editor / OS noise
+.DS_Store
+Thumbs.db
+
+# MYTHOS runtime data
+# Policy: keep directory placeholders and intentional fixtures in git.
+# Ignore generated local memory, replay, habit, glyph, benchmark, and runtime state.
+data/runtime/*
+!data/runtime/.gitkeep
+data/replay/*
+!data/replay/.gitkeep
+data/rift_store/items/*
+!data/rift_store/items/.gitkeep
+data/rift_store/indices/*
+!data/rift_store/indices/.gitkeep
+data/glyph_store/shards/*
+!data/glyph_store/shards/.gitkeep
+data/glyph_store/manifests/*
+!data/glyph_store/manifests/.gitkeep
+data/habits/*
+!data/habits/.gitkeep
+data/benchmarks/*
+!data/benchmarks/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+!data/fixtures/
+!data/fixtures/**

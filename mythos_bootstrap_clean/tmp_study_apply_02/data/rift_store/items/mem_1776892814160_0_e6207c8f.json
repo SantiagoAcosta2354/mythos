@@ -1,0 +1,33 @@
+{
+  "memory_id": "mem_1776892814160_0_e6207c8f",
+  "content": "Ambiguous requests can use deeper reasoning when evidence is partial.",
+  "memory_type": "study_claim",
+  "semantic_tags": [
+    "ambiguous",
+    "can",
+    "deeper",
+    "evidence",
+    "partial",
+    "reasoning",
+    "requests",
+    "study:approved",
+    "study:claim:study_curated_docs_router_documentation_claim_2_cf28105f",
+    "study:conflict:study_conflict_63d5e649efbc",
+    "study:cycle:study_cycle_1776892814156",
+    "study:domain:systems",
+    "study:global_conflict:global_study_conflict_63d5e649efbc",
+    "study:project:curated-router",
+    "study:source:study_curated_docs_router",
+    "study:source_conflict",
+    "study:source_kind:doc",
+    "study:source_subkind:docs",
+    "use",
+    "when"
+  ],
+  "gravity_score": 0.58,
+  "confidence": 0.84,
+  "created_at": 1776892814.160402,
+  "last_access_at": 1776892814.160402,
+  "source_ref": "study:study_curated_docs_router:doc:docs:docs/routing.md#claim=study_curated_docs_router_documentation_claim_2_cf28105f",
+  "access_count": 0
+}

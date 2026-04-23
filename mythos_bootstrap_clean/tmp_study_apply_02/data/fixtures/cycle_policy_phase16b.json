@@ -1,0 +1,26 @@
+{
+  "version": "phase16b-1",
+  "closure_policy_fixture": {
+    "cycle_id": "cycle_phase16b_blocked",
+    "require_bypass_if_pending_reviews": true,
+    "require_bypass_if_active_conflicts": true,
+    "require_bypass_if_high_risk": true,
+    "require_reason_min_length": 12
+  },
+  "override_cleanup_fixture": {
+    "cycle_id": "cycle_phase16b_cleanup",
+    "project_name": "local-router",
+    "min_age_hours": 0.001
+  },
+  "diff_filters": {
+    "reviewer": "phase16b-reviewer",
+    "priority": "high",
+    "project": "local-router",
+    "source_kind": "file",
+    "claim_state": "approved"
+  },
+  "decision_file_export": {
+    "cycle_id": "cycle_phase16b_decision",
+    "default_decision": "pending"
+  }
+}

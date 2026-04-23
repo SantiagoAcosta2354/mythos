@@ -1,0 +1,32 @@
+{
+  "format_version": "phase18a-1",
+  "cycle_id": "cycle_phase18a_fixture",
+  "queue_tokens": [
+    "study_review_phase18a_fixture"
+  ],
+  "approve": [
+    "review_phase18a_claim_1",
+    "review_phase18a_claim_1"
+  ],
+  "reject": [
+    "review_phase18a_cliam_2"
+  ],
+  "items": [
+    {
+      "review_id": "review_phase18a_claim_1",
+      "decision": "approve"
+    },
+    {
+      "review_id": "review_phase18a_claim_2",
+      "decision": "rejected"
+    }
+  ],
+  "reviewers": {},
+  "comments": {
+    "review_phase18a_claim_1": "approve after fixture review"
+  },
+  "priorities": {
+    "review_phase18a_claim_1": "high",
+    "review_phase18a_claim_2": "normal"
+  }
+}

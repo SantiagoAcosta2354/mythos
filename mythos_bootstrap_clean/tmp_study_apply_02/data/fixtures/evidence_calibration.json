@@ -1,0 +1,73 @@
+{
+  "version": "phase9a-1",
+  "intents": {
+    "definition": {
+      "central_coverage_floor": 0.34,
+      "central_target_floor": 0.82,
+      "support_coverage_floor": 0.25,
+      "support_target_floor": 0.45,
+      "out_of_base_threshold": 0.68,
+      "weak_retrieval_score": 0.38,
+      "tangential_penalty": 0.18,
+      "distractor_penalty": 0.36,
+      "max_tangential_share": 0.45,
+      "confidence_floor": 0.62
+    },
+    "comparison": {
+      "central_coverage_floor": 0.30,
+      "central_target_floor": 0.50,
+      "support_coverage_floor": 0.22,
+      "support_target_floor": 0.45,
+      "out_of_base_threshold": 0.62,
+      "weak_retrieval_score": 0.34,
+      "tangential_penalty": 0.16,
+      "distractor_penalty": 0.34,
+      "max_tangential_share": 0.35,
+      "confidence_floor": 0.58
+    },
+    "mechanism": {
+      "central_coverage_floor": 0.28,
+      "central_target_floor": 0.62,
+      "support_coverage_floor": 0.20,
+      "support_target_floor": 0.35,
+      "out_of_base_threshold": 0.66,
+      "weak_retrieval_score": 0.36,
+      "tangential_penalty": 0.15,
+      "distractor_penalty": 0.32,
+      "max_tangential_share": 0.42,
+      "confidence_floor": 0.58
+    },
+    "generic": {
+      "central_coverage_floor": 0.32,
+      "central_target_floor": 0.70,
+      "support_coverage_floor": 0.24,
+      "support_target_floor": 0.40,
+      "out_of_base_threshold": 0.64,
+      "weak_retrieval_score": 0.36,
+      "tangential_penalty": 0.18,
+      "distractor_penalty": 0.35,
+      "max_tangential_share": 0.40,
+      "confidence_floor": 0.60
+    }
+  },
+  "domains": {
+    "cryptography": {
+      "central_target_floor_delta": 0.04,
+      "out_of_base_threshold_delta": -0.04
+    },
+    "systems": {
+      "support_coverage_floor_delta": -0.03,
+      "out_of_base_threshold_delta": 0.03
+    },
+    "learning": {},
+    "general": {
+      "out_of_base_threshold_delta": -0.05,
+      "confidence_floor_delta": 0.03
+    }
+  },
+  "epistemic_metric_policy": {
+    "unsupported_confidence_ceiling": 0.60,
+    "uncertainty_verbosity_ceiling": 0.85,
+    "used_tangential_ceiling": 1.00
+  }
+}

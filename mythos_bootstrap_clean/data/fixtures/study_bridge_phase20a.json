@@ -1,0 +1,48 @@
+{
+  "version": "phase20a-1",
+  "project": "curated-router",
+  "cycle_id": "cycle_phase20a_curated_router",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?",
+    "Does the router always use fast path?",
+    "Summarize the disagreement between docs, code and tests for ambiguous requests."
+  ],
+  "memories": [
+    {
+      "content": "README says the curated router is the ultimate fast path and deep reasoning is never needed for simple lookup examples.",
+      "source_ref": "study:study_curated_readme_router:repo:readme:README.md#claim=phase20a_readme",
+      "source_kind": "repo",
+      "source_subkind": "readme",
+      "trust": "medium",
+      "gravity_score": 0.75,
+      "confidence": 0.78
+    },
+    {
+      "content": "Docs say ambiguous requests can use deeper reasoning when evidence is partial, while simple lookups stay shallow.",
+      "source_ref": "study:study_curated_docs_router:doc:docs:docs/routing.md#claim=phase20a_docs",
+      "source_kind": "doc",
+      "source_subkind": "docs",
+      "trust": "high",
+      "gravity_score": 0.78,
+      "confidence": 0.86
+    },
+    {
+      "content": "Code route(request) returns deep_reasoning when request.is_ambiguous and returns fast_path otherwise. The router can use deep reasoning for ambiguous requests.",
+      "source_ref": "study:study_curated_code_router:file:code:src/router.py#claim=phase20a_code",
+      "source_kind": "file",
+      "source_subkind": "code",
+      "trust": "high",
+      "gravity_score": 0.80,
+      "confidence": 0.86
+    },
+    {
+      "content": "Tests assert ambiguous requests return deep_reasoning and do not support using only the fast path for ambiguous requests.",
+      "source_ref": "study:study_curated_test_router:file:test:tests/test_router.py#claim=phase20a_test",
+      "source_kind": "file",
+      "source_subkind": "test",
+      "trust": "high",
+      "gravity_score": 0.82,
+      "confidence": 0.88
+    }
+  ]
+}

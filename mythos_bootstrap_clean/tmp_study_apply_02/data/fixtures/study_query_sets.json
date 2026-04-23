@@ -1,0 +1,421 @@
+{
+  "version": "phase19b-1",
+  "quotas": {
+    "max_per_domain": 8,
+    "max_per_project": 8,
+    "max_per_team": 6,
+    "max_per_environment": 6,
+    "max_per_window": 6,
+    "max_recent": 4,
+    "max_historical": 4
+  },
+  "canonical_windows": {
+    "global": {
+      "last_7d": {
+        "days": 7,
+        "description": "Recent governance audit window."
+      },
+      "last_30d": {
+        "days": 30,
+        "description": "Default monthly governance review window."
+      },
+      "audit_window": {
+        "days": 45,
+        "description": "Extended audit sweep for study mode."
+      }
+    },
+    "projects": {
+      "local-router": {
+        "release_window": {
+          "days": 14,
+          "description": "Local router release review window."
+        },
+        "release_2026_04": {
+          "days": 21,
+          "description": "Concrete local-router April 2026 release study window."
+        },
+        "audit_window": {
+          "days": 30,
+          "description": "Local router canonical audit window."
+        }
+      }
+    }
+  },
+  "purposes": {
+    "retrieval_impact": [
+      {
+        "query_id": "global_retrieval_governance",
+        "query": "governance retrieval impact baseline",
+        "action": "impact",
+        "before_after": false
+      }
+    ],
+    "cycle_audit": [
+      {
+        "query_id": "global_cycle_governance",
+        "query": "governance cycle audit baseline",
+        "action": "tombstone",
+        "before_after": true
+      }
+    ]
+  },
+  "projects": {
+    "local-router": {
+      "retrieval_impact": [
+        {
+          "query_id": "router_impact_deep_reasoning",
+          "query": "ambiguous requests deep reasoning",
+          "action": "impact",
+          "before_after": false
+        },
+        {
+          "query_id": "router_impact_fallback",
+          "query": "router fallback behavior",
+          "action": "impact",
+          "before_after": false
+        }
+      ],
+      "before_after_tombstone": [
+        {
+          "query_id": "router_tombstone_deep_reasoning",
+          "query": "ambiguous requests deep reasoning",
+          "action": "tombstone",
+          "before_after": true
+        }
+      ],
+      "before_after_restore": [
+        {
+          "query_id": "router_restore_fallback",
+          "query": "router fallback behavior",
+          "action": "restore",
+          "before_after": true
+        }
+      ],
+      "cycle_audit": [
+        {
+          "query_id": "router_cycle_audit",
+          "query": "router governance cycle audit",
+          "action": "tombstone",
+          "before_after": true
+        }
+      ]
+    },
+    "local-router-extra": {
+      "retrieval_impact": [
+        {
+          "query_id": "router_extra_config",
+          "query": "router extra config flag",
+          "action": "impact",
+          "before_after": false
+        }
+      ],
+      "cycle_audit": [
+        {
+          "query_id": "router_extra_cycle",
+          "query": "local router extra study cycle",
+          "action": "tombstone",
+          "before_after": true
+        }
+      ]
+    }
+  },
+  "domains": {
+    "systems": {
+      "retrieval_impact": [
+        {
+          "query_id": "systems_impact_governance",
+          "query": "cycle governance routing behavior",
+          "action": "impact",
+          "before_after": false
+        }
+      ],
+      "cycle_audit": [
+        {
+          "query_id": "systems_cycle_audit",
+          "query": "closed archived study evidence competition",
+          "action": "tombstone",
+          "before_after": true
+        }
+      ]
+    }
+  },
+  "teams": {
+    "core-study": {
+      "cycle_audit": [
+        {
+          "query_id": "team_core_cycle_patch",
+          "query": "study mode decision patch review",
+          "action": "tombstone",
+          "before_after": true,
+          "team": "core-study"
+        }
+      ],
+      "retrieval_impact": [
+        {
+          "query_id": "team_core_retrieval_trust",
+          "query": "trusted closed cycle evidence retrieval",
+          "action": "impact",
+          "before_after": false,
+          "team": "core-study"
+        }
+      ]
+    }
+  },
+  "environments": {
+    "local": {
+      "cycle_audit": [
+        {
+          "query_id": "env_local_cycle_dashboard",
+          "query": "local study mode governance dashboard",
+          "action": "tombstone",
+          "before_after": true,
+          "environment": "local"
+        }
+      ]
+    }
+  },
+  "profiles": {
+    "local_router_safety": {
+      "description": "Queries used to audit local-router safety and governance behavior.",
+      "extends": [
+        "systems_default"
+      ],
+      "projects": {
+        "local-router": {
+          "retrieval_impact": [
+            {
+              "query_id": "profile_router_impact_ambiguity",
+              "query": "ambiguous requests governance fallback",
+              "action": "impact",
+              "before_after": false
+            }
+          ],
+          "before_after_tombstone": [
+            {
+              "query_id": "profile_router_tombstone_budget",
+              "query": "budget override tombstone impact",
+              "action": "tombstone",
+              "before_after": true
+            }
+          ],
+          "before_after_restore": [
+            {
+              "query_id": "profile_router_restore_policy",
+              "query": "restore archived router evidence",
+              "action": "restore",
+              "before_after": true
+            }
+          ],
+          "cycle_audit": [
+            {
+              "query_id": "profile_router_cycle_closed_archived",
+              "query": "closed archived local router cycle governance",
+              "action": "tombstone",
+              "before_after": true
+            }
+          ]
+        }
+      },
+      "purposes": {
+        "cycle_audit": [
+          {
+            "query_id": "profile_shared_cycle_audit",
+            "query": "study cycle decision file round trip",
+            "action": "tombstone",
+            "before_after": true
+          }
+        ]
+      }
+    },
+    "systems_default": {
+      "description": "Domain-level systems audit profile.",
+      "domains": {
+        "systems": {
+          "retrieval_impact": [
+            {
+              "query_id": "systems_profile_retrieval",
+              "query": "systems retrieval audit from canonical profile",
+              "action": "impact",
+              "before_after": false
+            }
+          ],
+          "cycle_audit": [
+            {
+              "query_id": "systems_profile_cycle",
+              "query": "systems cycle audit query profile",
+              "action": "tombstone",
+              "before_after": true
+            }
+          ]
+        }
+      }
+    },
+    "router_governance_full": {
+      "description": "PHASE 17B inherited profile for local-router cycle, cleanup and decision-file audits.",
+      "extends": [
+        "local_router_safety",
+        "systems_default"
+      ],
+      "projects": {
+        "local-router": {
+          "retrieval_impact": [
+            {
+              "query_id": "router_full_retrieval_competition",
+              "query": "closed archived ungoverned router evidence competition",
+              "action": "impact",
+              "before_after": false
+            }
+          ],
+          "cycle_audit": [
+            {
+              "query_id": "router_full_cycle_batch_cleanup",
+              "query": "router cleanup batch governance cycle audit",
+              "action": "tombstone",
+              "before_after": true
+            }
+          ]
+        }
+      },
+      "purposes": {
+        "cycle_audit": [
+          {
+            "query_id": "router_full_decision_roundtrip",
+            "query": "decision file incremental validation cycle audit",
+            "action": "tombstone",
+            "before_after": true
+          }
+        ]
+      }
+    },
+    "router_study_mode": {
+      "description": "PHASE 18B profile spanning project, domain, team, local environment and canonical-window study-mode audits.",
+      "extends": [
+        "router_governance_full"
+      ],
+      "quotas": {
+        "max_per_domain": 3,
+        "max_per_project": 5,
+        "max_per_team": 2,
+        "max_per_environment": 2,
+        "max_per_window": 5,
+        "max_recent": 2,
+        "max_historical": 2
+      },
+      "teams": {
+        "core-study": {
+          "cycle_audit": [
+            {
+              "query_id": "profile_team_core_patch_roundtrip",
+              "query": "decision file suggested patch roundtrip",
+              "action": "tombstone",
+              "before_after": true,
+              "team": "core-study"
+            }
+          ]
+        }
+      },
+      "environments": {
+        "local": {
+          "retrieval_impact": [
+            {
+              "query_id": "profile_env_local_competition",
+              "query": "local closed archived ungoverned evidence competition",
+              "action": "impact",
+              "before_after": false,
+              "environment": "local"
+            }
+          ]
+        }
+      }
+    },
+    "router_guided_release": {
+      "description": "PHASE 19A guided Study Mode release profile for local-router.",
+      "extends": [
+        "router_study_mode"
+      ],
+      "quotas": {
+        "max_per_domain": 3,
+        "max_per_project": 6,
+        "max_per_team": 3,
+        "max_per_environment": 3,
+        "max_per_window": 4,
+        "max_recent": 2,
+        "max_historical": 2
+      },
+      "competition_weights": {
+        "cycle_state": {
+          "closed": 0.02,
+          "archived": -0.014
+        },
+        "trust_hint": {
+          "high": 0.012,
+          "low": -0.01
+        }
+      },
+      "projects": {
+        "local-router": {
+          "cycle_audit": [
+            {
+              "query_id": "router_guided_release_cycle",
+              "query": "guided study mode release governance audit",
+              "action": "tombstone",
+              "before_after": true,
+              "canonical_window": "release_2026_04"
+            }
+          ],
+          "retrieval_impact": [
+            {
+              "query_id": "router_guided_release_competition",
+              "query": "closed governed evidence versus ungoverned release evidence",
+              "action": "impact",
+              "before_after": false,
+              "canonical_window": "release_2026_04"
+            }
+          ]
+        }
+      },
+      "teams": {
+        "core-study": {
+          "cycle_audit": [
+            {
+              "query_id": "router_guided_release_manifest_competition",
+              "query": "release manifest governance competition audit",
+              "action": "impact",
+              "before_after": false,
+              "team": "core-study",
+              "environment": "local",
+              "canonical_window": "release_2026_04"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "release_metadata": {
+    "projects": {
+      "local-router": {
+        "manifest_path": "release_manifest_local_router.json",
+        "windows": {
+          "release_2026_04": {
+            "manifest_path": "release_manifest_local_router.json",
+            "release_tag": "v2026.04.0",
+            "markers": [
+              "release-2026-04",
+              "router-release-2026-04"
+            ],
+            "version": "2026.04.0"
+          },
+          "release_window": {
+            "manifest_path": "release_manifest_local_router.json",
+            "release_tag": "v2026.04.0",
+            "markers": [
+              "release-window",
+              "router-release-window"
+            ],
+            "version": "2026.04.0"
+          }
+        }
+      }
+    }
+  }
+}

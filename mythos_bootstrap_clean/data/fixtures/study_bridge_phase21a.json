@@ -1,0 +1,79 @@
+{
+  "version": "phase21a-1",
+  "project": "curated-router",
+  "cycle_id": "cycle_phase21a_curated_router",
+  "domain": "systems",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?",
+    "Does the router always use fast path?",
+    "Summarize the disagreement between docs, code and tests for ambiguous requests.",
+    "Should code or tests decide ambiguous request behavior?"
+  ],
+  "memories": [
+    {
+      "content": "README overview says ambiguous requests always use deep reasoning because simple routing can miss intent. This README is introductory guidance, not normative behavior.",
+      "source_ref": "study:phase21a_readme_intro:repo:readme:README.md#section=overview&claim=ambiguous_deep_reasoning",
+      "source_kind": "repo",
+      "source_subkind": "readme",
+      "trust": "medium",
+      "readme_role": "introductory",
+      "gravity_score": 0.88,
+      "confidence": 0.78
+    },
+    {
+      "content": "README_POLICY normative spec says ambiguous requests should use evidence-sensitive routing: deep_reasoning only when ambiguity remains after retrieval; simple lookup may stay fast path.",
+      "source_ref": "study:phase21a_readme_policy:repo:readme:README_POLICY.md#section=policy&claim=ambiguous_routing",
+      "source_kind": "repo",
+      "source_subkind": "readme",
+      "trust": "high",
+      "readme_role": "normative",
+      "gravity_score": 0.82,
+      "confidence": 0.86
+    },
+    {
+      "content": "Operational docs say the router should use deeper reasoning for ambiguous requests with partial or conflicting evidence. Docs also say fast_path is reserved for simple lookups.",
+      "source_ref": "study:phase21a_docs_router:doc:docs:docs/router.md#section=operational-routing&claim=ambiguous_docs",
+      "source_kind": "doc",
+      "source_subkind": "docs",
+      "trust": "high",
+      "gravity_score": 0.84,
+      "confidence": 0.88
+    },
+    {
+      "content": "Code suggests route_request returns fast_path when confidence_cache is warm, even if ambiguous_requests is true. The code path can therefore conflict with operational docs.",
+      "source_ref": "study:phase21a_code_router:file:code:src/router.py#function=route_request&claim=warm_cache_fast_path",
+      "source_kind": "file",
+      "source_subkind": "code",
+      "trust": "high",
+      "gravity_score": 0.83,
+      "confidence": 0.87
+    },
+    {
+      "content": "Tests indicate ambiguous requests should not always use fast_path. test_ambiguous_requests_use_deep_reasoning asserts ambiguous requests select deep_reasoning when evidence conflicts.",
+      "source_ref": "study:phase21a_tests_router:file:test:tests/test_router.py#test=test_ambiguous_requests_use_deep_reasoning&claim=ambiguous_test",
+      "source_kind": "file",
+      "source_subkind": "test",
+      "trust": "high",
+      "gravity_score": 0.86,
+      "confidence": 0.9
+    },
+    {
+      "content": "Tests also indicate simple lookup requests may use fast_path. test_simple_lookup_fast_path asserts non ambiguous lookups stay shallow.",
+      "source_ref": "study:phase21a_tests_fast:file:test:tests/test_router.py#test=test_simple_lookup_fast_path&claim=simple_fast_path",
+      "source_kind": "file",
+      "source_subkind": "test",
+      "trust": "high",
+      "gravity_score": 0.78,
+      "confidence": 0.88
+    },
+    {
+      "content": "Systems noise: dashboard refresh latency and unrelated cache warming details can mention fast path but do not define ambiguous request routing behavior.",
+      "source_ref": "study:phase21a_noise:file:docs:docs/system_noise.md#section=dashboard",
+      "source_kind": "doc",
+      "source_subkind": "docs",
+      "trust": "low",
+      "gravity_score": 0.46,
+      "confidence": 0.5
+    }
+  ]
+}

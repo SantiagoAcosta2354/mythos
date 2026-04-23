@@ -1,0 +1,14 @@
+﻿{
+  "allowed_repos": [
+    {
+      "path": "data/fixtures/curated_router_study_small",
+      "project_name": "curated-router-small",
+      "domain": "systems",
+      "license": "MIT",
+      "policy_profile": "framework_docs_first",
+      "max_files": 6,
+      "max_depth": 4,
+      "max_file_kb": 64
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "phase18b-1",
+  "patch_preview_export": {
+    "source_decision_file": "study_decision_file_invalid_phase18a.json",
+    "expected_preview_suffix": ".patch-preview.json",
+    "never_modify_original": true
+  },
+  "batch_patch_apply": {
+    "cycle_id": "cycle_phase18b_patch_batch",
+    "queue_token": "study_review_phase18b_fixture",
+    "expected_corrected_min": 2,
+    "expected_remaining_errors": "reported_by_item"
+  },
+  "markdown_dashboard": {
+    "required_sections": [
+      "Top Projects",
+      "Bypass Cycles",
+      "Cleanup Batches",
+      "Query Runs",
+      "Patch Activity"
+    ]
+  },
+  "canonical_windows": {
+    "project": "local-router",
+    "windows": [
+      "last_7d",
+      "last_30d",
+      "release_window",
+      "audit_window"
+    ]
+  },
+  "ledger_retention": {
+    "ledgers": [
+      "patch_suggestions",
+      "patch_previews",
+      "batch_patch",
+      "cleanup_batch_lifecycle",
+      "dashboards"
+    ],
+    "retain": 1,
+    "retain_days": 30
+  }
+}

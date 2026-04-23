@@ -1,0 +1,53 @@
+{
+  "version": "phase17b-1",
+  "cycle_id": "cycle_phase17b_fixture",
+  "queue_tokens": [
+    "queue_phase17b_fixture"
+  ],
+  "reviewer": "phase17b-reviewer",
+  "approve": [
+    "claim_phase17b_001",
+    "claim_phase17b_002",
+    "claim_phase17b_003"
+  ],
+  "reject": [
+    "claim_phase17b_004",
+    "claim_phase17b_005",
+    "claim_phase17b_999",
+    "claim_phase17b_003"
+  ],
+  "reopen": [
+    "claim_phase17b_006"
+  ],
+  "comments": {
+    "claim_phase17b_001": "Approve stable router behavior.",
+    "claim_phase17b_002": "Approve validated config claim.",
+    "claim_phase17b_003": "Conflicting entry should be corrected.",
+    "claim_phase17b_004": "Reject stale source claim.",
+    "claim_phase17b_006": "Reopen pending source review."
+  },
+  "reviewers": {
+    "claim_phase17b_001": "phase17b-reviewer",
+    "claim_phase17b_002": "phase17b-reviewer",
+    "claim_phase17b_003": "phase17b-reviewer",
+    "claim_phase17b_004": "phase17b-reviewer",
+    "claim_phase17b_006": "phase17b-reviewer"
+  },
+  "priorities": {
+    "claim_phase17b_001": "high",
+    "claim_phase17b_002": "normal",
+    "claim_phase17b_003": "high",
+    "claim_phase17b_004": "high",
+    "claim_phase17b_005": "normal",
+    "claim_phase17b_006": "low"
+  },
+  "items": [
+    {
+      "review_id": "claim_phase17b_007",
+      "decision": "invalid_state",
+      "comment": "Invalid state should produce allowed-state hint.",
+      "reviewer": "phase17b-reviewer",
+      "priority": "normal"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "manifest_schema_version": "1.0.0",
+  "fixture_schema_version": "1.0.0",
+  "compatibility_version": "22a-manifest",
+  "migration_notes": "Builds the curated-router-small Study Mode fixture from the local package directory.",
+  "version": "router-small-manifest-v1",
+  "project": "curated-router-small",
+  "cycle_id": "cycle_router_small_manifest_v1",
+  "domain": "systems",
+  "package_path": "curated_router_study_small",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?",
+    "Does the router always use fast path?",
+    "Summarize the disagreement between docs, code and tests for ambiguous requests."
+  ],
+  "sources": [
+    {
+      "path": "README.md",
+      "source_kind": "repo",
+      "source_subkind": "readme",
+      "trust": "medium",
+      "readme_role": "introductory",
+      "gravity_score": 0.74,
+      "confidence": 0.76,
+      "claim": "fast_path_default"
+    },
+    {
+      "path": "docs/routing.md",
+      "source_kind": "doc",
+      "source_subkind": "docs",
+      "trust": "high",
+      "gravity_score": 0.86,
+      "confidence": 0.89,
+      "claim": "ambiguity_requires_deep"
+    },
+    {
+      "path": "src/router.py",
+      "source_kind": "file",
+      "source_subkind": "code",
+      "trust": "high",
+      "gravity_score": 0.84,
+      "confidence": 0.87,
+      "claim": "mixed_scoring_router"
+    },
+    {
+      "path": "tests/test_router.py",
+      "source_kind": "file",
+      "source_subkind": "test",
+      "trust": "high",
+      "gravity_score": 0.88,
+      "confidence": 0.91,
+      "claim": "ambiguous_short_deep"
+    },
+    {
+      "path": "config/router_policy.json",
+      "source_kind": "file",
+      "source_subkind": "docs",
+      "trust": "high",
+      "gravity_score": 0.82,
+      "confidence": 0.9,
+      "claim": "policy_priority"
+    },
+    {
+      "path": "examples/ambiguous_cases.txt",
+      "source_kind": "example",
+      "source_subkind": "example",
+      "trust": "low",
+      "gravity_score": 0.42,
+      "confidence": 0.5,
+      "claim": "examples_do_not_override"
+    }
+  ]
+}

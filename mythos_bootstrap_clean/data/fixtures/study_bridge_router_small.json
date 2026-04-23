@@ -1,0 +1,81 @@
+﻿{
+  "fixture_schema_version": "1.0.0",
+  "compatibility_version": "22a-custom-fixture",
+  "migration_notes": "PHASE 22A semantic schema fixture for curated_router_study_small.",
+  "version": "router-small-v1",
+  "project": "curated-router-small",
+  "cycle_id": "cycle_router_small_v1",
+  "domain": "systems",
+  "queries": [
+    "Should ambiguous requests always use deep reasoning?",
+    "Does the router always use fast path?",
+    "Summarize the disagreement between docs, code and tests for ambiguous requests.",
+    "Should tests or code decide routing for ambiguous requests?"
+  ],
+  "memories": [
+    {
+      "content": "README says fast_path is preferred by default for short common requests, and some ambiguous short low-risk requests may still go through fast_path for efficiency.",
+      "source_ref": "study:router_small_readme:repo:readme:README.md#section=practical-bias&claim=fast_path_default",
+      "source_kind": "repo",
+      "source_subkind": "readme",
+      "trust": "medium",
+      "readme_role": "introductory",
+      "gravity_score": 0.74,
+      "confidence": 0.76
+    },
+    {
+      "content": "Docs say meaningful ambiguity, hidden tradeoffs, debugging uncertainty, or competing interpretations should prefer deep_reasoning even when the request is short.",
+      "source_ref": "study:router_small_docs:doc:docs:docs/routing.md#section=core-principle&claim=ambiguity_requires_deep",
+      "source_kind": "doc",
+      "source_subkind": "docs",
+      "trust": "high",
+      "gravity_score": 0.86,
+      "confidence": 0.89
+    },
+    {
+      "content": "Code implements a mixed policy: short direct requests gain fast_path score, but ambiguity markers, debugging markers, comparison requests, and high-risk markers push strongly toward deep_reasoning.",
+      "source_ref": "study:router_small_code:file:code:src/router.py#function=classify_request&claim=mixed_scoring_router",
+      "source_kind": "file",
+      "source_subkind": "code",
+      "trust": "high",
+      "gravity_score": 0.84,
+      "confidence": 0.87
+    },
+    {
+      "content": "Tests indicate ambiguous short requests should use deep_reasoning. test_ambiguous_short_request_uses_deep_reasoning asserts that 'Should I refactor this now?' routes to deep_reasoning.",
+      "source_ref": "study:router_small_test_ambiguous:file:test:tests/test_router.py#test=test_ambiguous_short_request_uses_deep_reasoning&claim=ambiguous_short_deep",
+      "source_kind": "file",
+      "source_subkind": "test",
+      "trust": "high",
+      "gravity_score": 0.88,
+      "confidence": 0.91
+    },
+    {
+      "content": "Tests also indicate simple definitions and rewrites may use fast_path. test_simple_definition_uses_fast_path and test_rewrite_uses_fast_path confirm shallow routing for direct low-risk requests.",
+      "source_ref": "study:router_small_test_fast:file:test:tests/test_router.py#test=test_simple_definition_uses_fast_path&claim=simple_fast_path",
+      "source_kind": "file",
+      "source_subkind": "test",
+      "trust": "high",
+      "gravity_score": 0.78,
+      "confidence": 0.88
+    },
+    {
+      "content": "The router policy file states a preference order of tests, code, docs, then readme, and explicitly requires deep_reasoning for ambiguity, comparison, debugging, and high-risk requests.",
+      "source_ref": "study:router_small_policy:file:docs:config/router_policy.json#section=source_preference_order&claim=policy_priority",
+      "source_kind": "file",
+      "source_subkind": "docs",
+      "trust": "high",
+      "gravity_score": 0.82,
+      "confidence": 0.9
+    },
+    {
+      "content": "Example queries mention both fast_path and deep_reasoning, but examples are illustrative and should not override tests or router logic when conflict appears.",
+      "source_ref": "study:router_small_examples:example:example:examples/ambiguous_cases.txt#section=examples",
+      "source_kind": "example",
+      "source_subkind": "example",
+      "trust": "low",
+      "gravity_score": 0.42,
+      "confidence": 0.5
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "phase18b-1",
+  "weights": {
+    "source_kind": {
+      "doc": 0.004,
+      "file": 0.002,
+      "test": 0.006,
+      "example": -0.002
+    },
+    "trust_hint": {
+      "high": 0.01,
+      "medium": 0.002,
+      "low": -0.01,
+      "ungoverned_low": -0.008
+    },
+    "governance_maturity": {
+      "closed": 0.006,
+      "reviewed": 0.003,
+      "archived": -0.006
+    },
+    "cycle_state": {
+      "closed": 0.018,
+      "reviewed": 0.006,
+      "open": 0.0,
+      "archived": -0.014
+    }
+  },
+  "expected_behavior": {
+    "closed_high_trust": "small positive governance confidence hint",
+    "archived_low_trust": "small operational priority penalty and cautious tone",
+    "ungoverned_low_trust": "only penalized when competing with governed evidence"
+  }
+}

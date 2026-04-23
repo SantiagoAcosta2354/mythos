@@ -1,0 +1,36 @@
+{
+  "version": "phase17a-1",
+  "cycle_id": "cycle_phase17a_fixture",
+  "queue_tokens": [
+    "queue_phase17a_fixture"
+  ],
+  "reason": "phase17a invalid fixture decision file",
+  "reviewer": "",
+  "approve": [
+    "claim_phase17a_001",
+    "claim_phase17a_001",
+    "claim_phase17a_missing"
+  ],
+  "reject": [
+    "claim_phase17a_001",
+    "claim_phase17a_002"
+  ],
+  "reopen": [
+    "claim_phase17a_invalid_state"
+  ],
+  "comments": {
+    "claim_phase17a_001": "",
+    "claim_phase17a_002": ""
+  },
+  "reviewers": {},
+  "priorities": {
+    "claim_phase17a_001": "high"
+  },
+  "items": [
+    {
+      "review_id": "claim_phase17a_invalid_state",
+      "decision": "maybe",
+      "priority": "low"
+    }
+  ]
+}

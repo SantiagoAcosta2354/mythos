@@ -1,0 +1,38 @@
+{
+  "version": "phase16a-1",
+  "cycles": [
+    {
+      "cycle_id": "cycle_phase16a_pending",
+      "project_name": "local-router",
+      "state": "open",
+      "pending_review_count": 2,
+      "risk_level": "medium",
+      "expected_close_guardrail": "pending_reviews"
+    },
+    {
+      "cycle_id": "cycle_phase16a_high_risk",
+      "project_name": "local-router",
+      "state": "reviewed",
+      "pending_review_count": 0,
+      "risk_level": "high",
+      "expected_close_guardrail": "risk_level"
+    }
+  ],
+  "override_lifecycle": [
+    {
+      "cycle_id": "cycle_phase16a_override",
+      "project_name": "local-router",
+      "status": "expired",
+      "expected_cleanup": true
+    }
+  ],
+  "query_history": [
+    {
+      "cycle_id": "cycle_phase16a_query",
+      "project_name": "local-router",
+      "action_type": "retrieval_before_after",
+      "recorded_by": "fixture-reviewer",
+      "query": "router fallback behavior"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "phase17a-fixture",
+  "closure_policy": {
+    "require_bypass_if_pending_reviews": true,
+    "require_bypass_if_active_conflicts": true,
+    "require_bypass_if_high_risk": true,
+    "require_reason_min_length": 8
+  },
+  "override_cleanup": {
+    "preview_before_apply": true,
+    "filters": [
+      "cycle_id",
+      "project",
+      "age"
+    ]
+  },
+  "query_profiles": [
+    "local_router_safety",
+    "systems_default"
+  ],
+  "decision_file_roundtrip": {
+    "validate_before_apply": true,
+    "item_level_errors": true,
+    "comments_reviewers_priorities": true
+  }
+}

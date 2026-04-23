@@ -1,0 +1,27 @@
+{
+  "approve_ranges": [
+    "2-3"
+  ],
+  "reject_ranges": [
+    "1-1"
+  ],
+  "reason": "phase14b bulk review",
+  "comment": "reviewed by fixture policy",
+  "reviewer": "phase14b-fixture",
+  "priority": "normal",
+  "comments": {
+    "claim_002": "approved because test/doc alignment is strong",
+    "claim_003": "approved because config confirms behavior",
+    "src_001": "rejected because source needs manual validation"
+  },
+  "reviewers": {
+    "claim_002": "fixture-reviewer-a",
+    "claim_003": "fixture-reviewer-a",
+    "src_001": "fixture-reviewer-b"
+  },
+  "priorities": {
+    "claim_002": "high",
+    "claim_003": "normal",
+    "src_001": "low"
+  }
+}

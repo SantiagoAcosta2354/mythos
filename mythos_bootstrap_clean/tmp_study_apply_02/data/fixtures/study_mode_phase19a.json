@@ -1,0 +1,55 @@
+{
+  "version": "phase19a-1",
+  "preview_promotion": {
+    "cycle_id": "cycle_phase19a_fixture",
+    "reviewer": "phase19a-reviewer",
+    "reason": "promote reviewed patch preview into official decision file"
+  },
+  "guided_study_flow": {
+    "cycle_id": "cycle_phase19a_fixture",
+    "project": "local-router",
+    "domain": "systems",
+    "query_profile": "router_guided_release",
+    "canonical_window": "release_2026_04",
+    "team": "core-study",
+    "environment": "local",
+    "steps": [
+      "intake",
+      "review_queue",
+      "decision_patch",
+      "query_audit",
+      "cleanup_preview",
+      "report_export"
+    ]
+  },
+  "period_dashboard": {
+    "periods": [
+      "day",
+      "week",
+      "canonical",
+      "project"
+    ],
+    "references": [
+      "reports",
+      "diffs",
+      "decision_files",
+      "cleanup_batches"
+    ]
+  },
+  "ledger_compaction": {
+    "ledgers": [
+      "patch_previews",
+      "cleanup_batch_lifecycle",
+      "dashboards"
+    ],
+    "snapshot_before_compaction": true
+  },
+  "project_budget_competition_weights": {
+    "precedence": [
+      "study_policy",
+      "query_profile",
+      "project_budget"
+    ],
+    "project": "local-router"
+  }
+}

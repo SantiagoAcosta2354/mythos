@@ -1,0 +1,26 @@
+
+{
+  "policy_name": "router_study_small_v1",
+  "default_route_bias": "fast_path",
+  "source_preference_order": [
+    "tests",
+    "code",
+    "docs",
+    "readme"
+  ],
+  "deep_reasoning_rules": {
+    "ambiguity_requires_deep_reasoning": true,
+    "comparison_requires_deep_reasoning": true,
+    "debugging_requires_deep_reasoning": true,
+    "high_risk_requires_deep_reasoning": true
+  },
+  "fast_path_rules": {
+    "short_direct_definition": true,
+    "simple_rewrite": true,
+    "simple_formatting": true
+  },
+  "notes": [
+    "README may describe operational bias toward fast_path.",
+    "Tests and code are considered stronger evidence than README summaries."
+  ]
+}

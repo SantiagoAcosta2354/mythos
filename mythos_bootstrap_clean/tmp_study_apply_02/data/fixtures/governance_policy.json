@@ -1,0 +1,42 @@
+{
+  "version": "phase12a-1",
+  "min_support": 2,
+  "max_adjustments_per_run": 12,
+  "max_delta_per_memory": 0.04,
+  "gravity_step": 0.015,
+  "confidence_step": 0.012,
+  "min_confidence": 0.2,
+  "max_confidence": 0.98,
+  "min_gravity": 0.05,
+  "max_gravity": 0.98,
+  "compact_keep_latest": 200,
+  "conflict_penalty_threshold": 2,
+  "consolidation_max_items": 12,
+  "consolidation_gravity_step": 0.01,
+  "consolidation_confidence_step": 0.008,
+  "domain_batch_limits": {
+    "cryptography": 3,
+    "systems": 4,
+    "learning": 5,
+    "general": 3
+  },
+  "intent_batch_limits": {
+    "definition": 6,
+    "mechanism": 4,
+    "comparison": 2,
+    "generic": 3
+  },
+  "promotion_rules": {
+    "min_net_support": 2,
+    "min_claim_support": 1,
+    "block_conflict_pairs": true
+  },
+  "degradation_rules": {
+    "min_negative_support": 2,
+    "min_claim_failures": 1
+  },
+  "conflict_watch_rules": {
+    "active_occurrences": 2,
+    "stale_after_days": 45
+  }
+}
